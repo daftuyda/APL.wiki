@@ -6,4 +6,5 @@
 ## [Setup](https://github.com/AmIVoid/APL/wiki/Setup)
 
 ***
+### [Issues](https://github.com/AmIVoid/APL/wiki/APL-Score)
 ### [Issues](https://github.com/AmIVoid/APL/wiki/Issues)
