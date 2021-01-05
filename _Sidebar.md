@@ -1,0 +1,9 @@
+# [Home](https://github.com/AmIVoid/APL/wiki)
+
+***
+# Usage
+## [Installing](https://github.com/AmIVoid/APL/wiki/Installing)
+## [Setup](https://github.com/AmIVoid/APL/wiki/Setup)
+
+***
+### [Issues](https://github.com/AmIVoid/APL/wiki/Issues)
