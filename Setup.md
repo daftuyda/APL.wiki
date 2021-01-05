@@ -5,6 +5,7 @@ I will be making a video tutorial on how to setup APL for google sheets.
 Before starting APL you will need to have a few things for Google sheets to work.
 ## APL Spreadsheet
 You can make your own spreadsheet for APL but I encourage that you copy my [example spreadsheet](https://docs.google.com/spreadsheets/d/1mOCYbzkizOQam56_DgkN5rL_xn9BRLyKh4p3yjfb5qs/edit?usp=sharing) and use that. To make a copy, go to File > Make a Copy
+
 ![Make copy](https://puu.sh/H40dI.png)
 
 ## Enabling the API
