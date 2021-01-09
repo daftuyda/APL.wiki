@@ -35,7 +35,7 @@ One last step is to copy the service account email and add it as an editor to yo
 ![Editor](https://puu.sh/H40uG.png)
 
 ## Running APL
-Running GUI.py will show you 3 input boxes and 3 button as well as an indicator to show if credentials.json is present in the folder. Fill out the boxes with your details like so.
+Running APL will show you 3 input boxes and 3 button as well as an indicator to show if credentials.json is present in the folder. Fill out the boxes with your details like so.
 
 ![GUI](https://puu.sh/H40xH.png)
 
@@ -43,4 +43,4 @@ Your spreadsheet ID can be found in the URL of your spreadsheet e.g. (https://do
 The sheet name you will want to use is `Raw Data` if you've copied the example spreadsheet.
 
 With that everything is ready to be run, if you wish to save your data (AniList name, Spreadsheet ID and Sheet Name) the `Save data` button will keep that data in a local file to be used the next time you open APL.
-### Note: Inputting the data to the google sheet can take a while, the program will create an alert box to tell you when it is done. When the program doesnt respond it doesn't mean it's crashed.
+### Note: Inputting the data to the google sheet can take a while, the program will create an alert box to tell you when it is done. When the program doesn't respond it doesn't mean it's crashed.
